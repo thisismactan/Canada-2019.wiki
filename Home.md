@@ -1,3 +1,5 @@
+You're currently reading the wiki for the official Election StatSheet forecast for the 2019 Canadian federal election.
+
 # The mission
 In an effort to make my election forecasts at Quora's [**Election StatSheet**](https://www.quora.com/q/oiyuqaivfyhwrelh) blog/Space 100% transparent, I've decided, from here on out, to put the entire forecasting workflow on Github. If this goes well, I'm going to put all my major forecasting projects up in publicly available repos so that, in principle, anyone should be able to clone a repo, run the appropriate scripts, and obtain exactly the same results as I do. On a practical level, I believe that this is just good practice to keep myself intellectually honest and to assure all readers that I'm not just making up everything; I also think it's a good idea to show everyone what the workflow looks like and get feedback from experienced hands.
 
