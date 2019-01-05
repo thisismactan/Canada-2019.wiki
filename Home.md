@@ -1,1 +1,1 @@
-Welcome to the Canada-2019 wiki!
+You're reading the StatSheet 2019 Canadian elections wiki. Hooray!
