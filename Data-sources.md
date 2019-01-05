@@ -1,0 +1,5 @@
+- **Election results data** are downloadable from [Elections Canada](http://www.elections.ca/content.aspx?section=ele&lang=e). These include election results at the precinct level from all federal elections going back to 2004. Both the raw and processed versions can be found in the Data directory.
+- **Candidate lists** are also downloadable from Elections Canada, albeit with some mild manual pre-cleaning by me.
+- **Shapefiles** are also also downloadable from Elections Canada [here](https://open.canada.ca/data/en/dataset/737be5ea-27cf-48a3-91d6-e835f11834b0).
+- **Demographics data** are downloadable from Statistics Canada highlight tables [here](https://www12.statcan.gc.ca/census-recensement/2016/dp-pd/hlt-fst/index-eng.cfm), with some moderate manual pre-cleaning. 
+- **Polling data** is scraped from polls listed on [this Wikipedia page](https://en.wikipedia.org/wiki/Opinion_polling_in_the_43rd_Canadian_federal_election). National data is directly scraped; provincial data is compiled by hand.
