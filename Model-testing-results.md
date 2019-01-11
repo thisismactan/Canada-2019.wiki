@@ -1,10 +1,10 @@
-For convenience's (and transparency's) sake
+For convenience's (and transparency's) sake, I include the accuracy of the different models I'm testing here so that I don't have to run leave one out cross-validation (LOOCV) every time.
 
 # Random forest
 ## Attempt 1: Default options.
 * Predictors: National/regional popular vote share, lagged district/national/regional vote share, campaign contributions,
 fraction of campaign contributions, whether province is Quebec or not.
-* Leave one out cross-validation (LOOCV) RMSE: 
+* LOOCV RMSE: 
 
 |                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
 |------------------------|----------|-------|-------|-------|--------|---------|
@@ -29,4 +29,3 @@ fraction of campaign contributions, whether province is Quebec or not.
 |  2006                  |      308 |0.0418 |0.0593 |0.0298 |0.0122  |0.0215   |
 |  2008                  |      308 |0.0557 |0.0606 |0.0534 |0.0236  |0.0209   |
 |  2011                  |      308 |0.0461 |0.0422 |0.0527 |0.0221  |0.0184   |
-
