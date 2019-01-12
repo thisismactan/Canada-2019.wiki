@@ -22,7 +22,7 @@ fraction of campaign contributions, whether province is Quebec or not.
 |  Quebec                |      225 |0.0448 |0.0650 |0.0442 |0.00865 |0.0411   |
 |  The frigid northlands |        9 |0.0743 |0.0728 |0.0787 |0.0297  |         |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/rf_errors_region.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_errors_region.png)
 
 * LOOCV RMSE by year:
 
@@ -32,7 +32,7 @@ fraction of campaign contributions, whether province is Quebec or not.
 |  2008                  |      308 |0.0557 |0.0606 |0.0534 |0.0236  |0.0209   |
 |  2011                  |      308 |0.0461 |0.0422 |0.0527 |0.0221  |0.0184   |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/rf_errors_year.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_errors_year.png)
 
 ## Attempt 2: Default options.
 * Predictors: National/regional popular vote share, lagged district/national/regional vote share, campaign contributions,
@@ -55,7 +55,7 @@ fraction of campaign contributions, whether province is Quebec or not, *populati
 |  Quebec                |      225 |0.0452 |0.0646 |0.0425 |0.00850 |0.0401   |
 |  The frigid northlands |        9 |0.0714 |0.0686 |0.0800 |0.0321  |         |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/rf_pop_errors_region.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_pop_errors_region.png)
 
 * LOOCV RMSE by year:
 
@@ -65,7 +65,7 @@ fraction of campaign contributions, whether province is Quebec or not, *populati
 |  2008                  |      308 |0.0557 |0.0587 |0.0521 |0.0235  |0.0205   |
 |  2011                  |      308 |0.0460 |0.0426 |0.0522 |0.0220  |0.0177   |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/rf_pop_errors_year.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_pop_errors_year.png)
 
 # Gradient boosting
 ## Attempt 1: Uses 77-fold cross-validation to tune hyperparameters.
@@ -90,7 +90,7 @@ fraction of campaign contributions, whether province is Quebec or not, populatio
 |  Quebec                |      225 |0.0399 |0.0592 |0.0418 |0.00892 |0.0457   |
 |  The frigid northlands |        9 |0.0799 |0.0962 |0.0103 |0.0264  |         |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/xgb_errors_region.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/xgb_errors_region.png)
 
 * LOOCV RMSE by year:
 
@@ -100,4 +100,4 @@ fraction of campaign contributions, whether province is Quebec or not, populatio
 |  2008                  |      308 |0.0531 |0.0583 |0.0538 |0.0229  |0.0190   |
 |  2011                  |      308 |0.0530 |0.0454 |0.0536 |0.0244  |0.0119   |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/xgb_errors_years.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/xgb_errors_years.png)
