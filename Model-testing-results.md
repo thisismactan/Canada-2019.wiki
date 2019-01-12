@@ -22,6 +22,8 @@ fraction of campaign contributions, whether province is Quebec or not.
 |  Quebec                |      225 |0.0448 |0.0650 |0.0442 |0.00865 |0.0411   |
 |  The frigid northlands |        9 |0.0743 |0.0728 |0.0787 |0.0297  |         |
 
+![Overall distribution of errors by party and region.](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/rf_errors_region.png)
+
 * LOOCV RMSE by year:
 
 |          Election year |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
@@ -29,3 +31,5 @@ fraction of campaign contributions, whether province is Quebec or not.
 |  2006                  |      308 |0.0418 |0.0593 |0.0298 |0.0122  |0.0215   |
 |  2008                  |      308 |0.0557 |0.0606 |0.0534 |0.0236  |0.0209   |
 |  2011                  |      308 |0.0461 |0.0422 |0.0527 |0.0221  |0.0184   |
+
+![Overall distribution of errors by party and year.](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/rf_errors_year.png)
