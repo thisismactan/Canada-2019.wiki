@@ -66,3 +66,38 @@ fraction of campaign contributions, whether province is Quebec or not, *populati
 |  2011                  |      308 |0.0460 |0.0426 |0.0522 |0.0220  |0.0177   |
 
 ![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/rf_pop_errors_year.png)
+
+# Gradient boosting
+## Attempt 1: Uses 77-fold cross-validation to tune hyperparameters.
+* Predictors: National/regional popular vote share, lagged district/national/regional vote share, campaign contributions,
+fraction of campaign contributions, whether province is Quebec or not, population and population growth rate.
+* Something clearly awful has happened with the Bloc.
+* LOOCV RMSE: 
+
+|                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  Canada                |      924 |0.0495 |0.0544 |0.0481 |0.0205  |   0.0174|
+
+* LOOCV RMSE by region:
+
+|                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  Alberta               |       84 |0.0356 |0.0572 |0.0290 |0.0153  |         |
+|  Atlantic              |       96 |0.0736 |0.0904 |0.0778 |0.0267  |         |
+|  British Columbia      |      108 |0.0533 |0.0427 |0.0472 |0.0377  |         |
+|  Ontario               |      318 |0.0433 |0.0387 |0.0379 |0.0185  |         |
+|  Prairie               |       84 |0.0616 |0.0402 |0.0596 |0.0128  |         |
+|  Quebec                |      225 |0.0399 |0.0592 |0.0418 |0.00892 |0.0457   |
+|  The frigid northlands |        9 |0.0799 |0.0962 |0.0103 |0.0264  |         |
+
+![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/xgb_errors_region.png)
+
+* LOOCV RMSE by year:
+
+|          Election year |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  2006                  |      308 |0.0415 |0.0586 |0.0343 |0.0119  |0.0200   |
+|  2008                  |      308 |0.0531 |0.0583 |0.0538 |0.0229  |0.0190   |
+|  2011                  |      308 |0.0530 |0.0454 |0.0536 |0.0244  |0.0119   |
+
+![](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/Model%20graphs/xgb_errors_years.png)
