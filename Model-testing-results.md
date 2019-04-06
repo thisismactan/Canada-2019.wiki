@@ -67,11 +67,44 @@ fraction of campaign contributions, whether province is Quebec or not, *populati
 
 ![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_pop_errors_year.png)
 
+## Attempt 3: 10-fold cross-validation to tune `mtry` parameter (number of predictors used for each tree).
+* Predictors: Predictors: National/regional popular vote share, lagged district/national/regional vote share, campaign contributions, fraction of campaign contributions, whether province is Quebec or not, population growth rate, *percent over 65, percent with a university certificate or degree, percent female, and percent visible minority.*
+* 10-fold cross-validation found that the best values for `mtry` were 9 for the Liberals and Conservatives, 8 for the NDP, 17 for the Greens, and 12 for the Bloc.
+* LOOCV RMSE: 
+
+|                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  Canada                |      924 |0.0466 |0.0527 |0.0451 |0.0191  |   0.0203|
+
+* LOOCV RMSE by region:
+
+|                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  Alberta               |       84 |0.0274 |0.0466 |0.0279 |0.0176  |         |
+|  Atlantic              |       96 |0.0680 |0.0873 |0.0736 |0.0265  |         |
+|  British Columbia      |      108 |0.0489 |0.0435 |0.0433 |0.0323  |         |
+|  Ontario               |      318 |0.0402 |0.0360 |0.0362 |0.0166  |         |
+|  Prairie               |       84 |0.0564 |0.0448 |0.0540 |0.0138  |         |
+|  Quebec                |      225 |0.0427 |0.0604 |0.0404 |0.00883 |0.0411   |
+|  The frigid northlands |        9 |0.0721 |0.0731 |0.0814 |0.0326  |         |
+
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_demographics_errors_region.png)
+
+* LOOCV RMSE by year:
+
+|          Election year |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  2006                  |      308 |0.0403 |0.0570 |0.0297 |0.0124  |0.0218   |
+|  2008                  |      308 |0.0529 |0.0572 |0.0516 |0.0231  |0.0208   |
+|  2011                  |      308 |0.0456 |0.0427 |0.0505 |0.0201  |0.0181   |
+
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_demographics_errors_year.png)
+
 # Gradient boosting
 ## Attempt 1: Uses 77-fold cross-validation to tune hyperparameters.
 * Predictors: National/regional popular vote share, lagged district/national/regional vote share, campaign contributions,
 fraction of campaign contributions, whether province is Quebec or not, population and population growth rate.
-* Something clearly awful has happened with the Bloc.
+* Something clearly awful has happened with the Bloc. (Turns out this was a data error.)
 * LOOCV RMSE: 
 
 |                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
