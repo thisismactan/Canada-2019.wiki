@@ -29,6 +29,6 @@ This can be summarized in a **calibration table**, which pools test cases into b
 
 The model is well calibrated in high-certainty districts, but less so in the toss-ups and competitive seats. This is more easily visible on a calibration plot that compares the probability bracket to the percent called correctly:
 
-![Model calibration for the 2018 US House elections.](https://github.com/thisismactan/Canada-2019/blob/master/Miscellanea/2018_house_calibration.png)
+![Model calibration for the 2018 US House elections.](https://github.com/thisismactan/Canada-2019/blob/master/Output/2018_house_calibration.png)
 
 A well calibrated model should have the points line up close to the 45-degree line. There's still the matter of deciding what probability buckets to use---as you can see, the model calibration alone isn't quite fair to the 2018 forecast, since the number of districts in the competitive buckets is so small. Figuring out which buckets to use will come only after the model's been built and can start producing actual probabilities.
