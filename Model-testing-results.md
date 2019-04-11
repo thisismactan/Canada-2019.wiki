@@ -122,6 +122,28 @@ fraction of campaign contributions, whether province is Quebec or not, *populati
 
 ![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf2_demographics_errors_region.png)
 
+## Attempt 5: A simplified model that can be run without fundraising data.
+* See code for values of `mtry` and predictors.
+* LOOCV RMSE: 
+
+|                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  Canada                |      924 |0.0221 |0.0252 |0.0208 |0.0109  |   0.0085|
+
+* LOOCV RMSE by region:
+
+|                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  Alberta               |       84 |0.0146 |0.0247 |0.0140 |0.0084  |         |
+|  Atlantic              |       96 |0.0326 |0.0380 |0.0355 |0.0164  |         |
+|  British Columbia      |      108 |0.0225 |0.0209 |0.0200 |0.0212  |         |
+|  Ontario               |      318 |0.0190 |0.0172 |0.0158 |0.0079  |         |
+|  Prairie               |       84 |0.0262 |0.0207 |0.0246 |0.0070  |         |
+|  Quebec                |      225 |0.0204 |0.0307 |0.0187 |0.0037  |0.0171   |
+|  The frigid northlands |        9 |0.0315 |0.0284 |0.0324 |0.0152  |         |
+
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_simple_errors_region.png)
+
 * LOOCV RMSE by year:
 
 |          Election year |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
@@ -130,7 +152,7 @@ fraction of campaign contributions, whether province is Quebec or not, *populati
 |  2008                  |      308 |0.0225 |0.0240 |0.0224 |0.0089  |0.0086   |
 |  2011                  |      308 |0.0193 |0.0178 |0.0220 |0.0091  |0.0075   |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf2_demographics_errors_year.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/rf_simple_errors_year.png)
 
 # Gradient boosting
 ## Attempt 1: Uses 77-fold cross-validation to tune hyperparameters.
