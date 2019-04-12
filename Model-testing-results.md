@@ -1,5 +1,37 @@
 For convenience's (and transparency's) sake, I include the accuracy of the different models I'm testing here so that I don't have to run leave one out cross-validation (LOOCV) every time.
 
+# Linear regression
+## Attempt 1: Doesn't include fundraising numbers, as we don't have those data yet.
+* LOOCV RMSE: 
+
+|                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  Canada                |      924 |0.0480 |0.0538 |0.0488 |0.0232  |   0.0200|
+
+* LOOCV RMSE by region:
+
+|                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  Alberta               |       84 |0.0273 |0.0442 |0.0328 |0.0158  |         |
+|  Atlantic              |       96 |0.0763 |0.0954 |0.0772 |0.0369  |         |
+|  British Columbia      |      108 |0.0474 |0.0367 |0.0423 |0.0422  |         |
+|  Ontario               |      318 |0.0422 |0.0350 |0.0381 |0.0179  |         |
+|  Prairie               |       84 |0.0576 |0.0360 |0.0636 |0.0145  |         |
+|  Quebec                |      225 |0.0408 |0.0654 |0.0472 |0.00957 |0.0403   |
+|  The frigid northlands |        9 |0.0684 |0.0568 |0.0664 |0.0421  |         |
+
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/linear_model_errors_region.png)
+
+* LOOCV RMSE by year:
+
+|          Election year |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
+|------------------------|----------|-------|-------|-------|--------|---------|
+|  2006                  |      308 |0.0403 |0.0537 |0.0325 |0.0122  |0.0197   |
+|  2008                  |      308 |0.0545 |0.0627 |0.0544 |0.0263  |0.0193   |
+|  2011                  |      308 |0.0481 |0.0432 |0.0559 |0.0279  |0.0209   |
+
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/linear_model_errors_years.png)
+
 # Random forest
 ## Attempt 1: Default options.
 * Predictors: National/regional popular vote share, lagged district/national/regional vote share, campaign contributions,
