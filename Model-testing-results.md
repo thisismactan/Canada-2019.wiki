@@ -6,19 +6,19 @@ For convenience's (and transparency's) sake, I include the accuracy of the diffe
 
 |                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
 |------------------------|----------|-------|-------|-------|--------|---------|
-|  Canada                |      924 |0.0480 |0.0538 |0.0488 |0.0232  |   0.0200|
+|  Canada                |      924 |0.0472 |0.0534 |0.0483 |0.0233  |   0.0200|
 
 * LOOCV RMSE by region:
 
 |                 Region |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
 |------------------------|----------|-------|-------|-------|--------|---------|
-|  Alberta               |       84 |0.0273 |0.0442 |0.0328 |0.0158  |         |
-|  Atlantic              |       96 |0.0763 |0.0954 |0.0772 |0.0369  |         |
-|  British Columbia      |      108 |0.0474 |0.0367 |0.0423 |0.0422  |         |
-|  Ontario               |      318 |0.0422 |0.0350 |0.0381 |0.0179  |         |
-|  Prairie               |       84 |0.0576 |0.0360 |0.0636 |0.0145  |         |
-|  Quebec                |      225 |0.0408 |0.0654 |0.0472 |0.00957 |0.0403   |
-|  The frigid northlands |        9 |0.0684 |0.0568 |0.0664 |0.0421  |         |
+|  Alberta               |       84 |0.0268 |0.0433 |0.0327 |0.0155  |         |
+|  Atlantic              |       96 |0.0759 |0.0934 |0.0767 |0.0368  |         |
+|  British Columbia      |      108 |0.0458 |0.0384 |0.0410 |0.0422  |         |
+|  Ontario               |      318 |0.0417 |0.0350 |0.0378 |0.0179  |         |
+|  Prairie               |       84 |0.0550 |0.0359 |0.0621 |0.0145  |         |
+|  Quebec                |      225 |0.0407 |0.0650 |0.0471 |0.00973 |0.0403   |
+|  The frigid northlands |        9 |0.0688 |0.0548 |0.0644 |0.0420  |         |
 
 ![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/linear_model_errors_region.png)
 
@@ -26,9 +26,9 @@ For convenience's (and transparency's) sake, I include the accuracy of the diffe
 
 |          Election year |        n |   LPC |   CPC |   NDP |  Green |     Bloc|
 |------------------------|----------|-------|-------|-------|--------|---------|
-|  2006                  |      308 |0.0403 |0.0537 |0.0325 |0.0122  |0.0197   |
-|  2008                  |      308 |0.0545 |0.0627 |0.0544 |0.0263  |0.0193   |
-|  2011                  |      308 |0.0481 |0.0432 |0.0559 |0.0279  |0.0209   |
+|  2006                  |      308 |0.0403 |0.0547 |0.0327 |0.0122  |0.0201   |
+|  2008                  |      308 |0.0538 |0.0619 |0.0533 |0.0264  |0.0190   |
+|  2011                  |      308 |0.0467 |0.0417 |0.0554 |0.0279  |0.0209   |
 
 ![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/linear_model_errors_years.png)
 
