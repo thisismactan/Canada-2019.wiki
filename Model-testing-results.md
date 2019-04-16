@@ -30,7 +30,7 @@ For convenience's (and transparency's) sake, I include the accuracy of the diffe
 |  2008                  |      308 |0.0538 |0.0619 |0.0533 |0.0264  |0.0190   |
 |  2011                  |      308 |0.0467 |0.0417 |0.0554 |0.0279  |0.0209   |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/linear_model_errors_years.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/linear_model_errors_year.png)
 
 # Random forest
 ## Attempt 1: Default options.
@@ -219,4 +219,4 @@ fraction of campaign contributions, whether province is Quebec or not, populatio
 |  2008                  |      308 |0.0531 |0.0583 |0.0538 |0.0229  |0.0190   |
 |  2011                  |      308 |0.0530 |0.0454 |0.0536 |0.0244  |0.0119   |
 
-![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/xgb_errors_years.png)
+![](https://github.com/thisismactan/Canada-2019/blob/master/Output/Model%20graphs/xgb_errors_year.png)
